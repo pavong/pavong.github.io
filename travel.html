@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>pascal | travel</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/travel.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="favicon/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+
+    <style>
+        html, body {
+            height: 100%;
+            width: 100%;
+            margin: 0;
+            font-size: 20px;
+            font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+            background-color: #f7f3ee;
+            color: #696969;
+        }
+
+        body {
+            padding: 24px;
+            box-sizing: border-box;
+        }
+
+        .travel-page {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        #map-container {
+            width: 100%;
+            border: none;
+            border-radius: 0;
+            background: transparent;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        #map-container .world-map,
+        #map-container svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        #content-panel {
+            width: 100%;
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+            padding: 28px 32px;
+        }
+
+        .content-card {
+            max-width: 900px;
+        }
+
+        h1, h2, h3 {
+            color: #696969;
+        }
+
+        h1 {
+            font-size: 2.4rem;
+            margin-bottom: 8px;
+            color: #e58422;
+        }
+
+        .intro {
+            font-size: 1.05rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 900px) {
+            .travel-page {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                flex-basis: auto;
+                min-width: 0;
+                min-height: 280px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="travel-page">
+        <section id="map-container">
+            <div id="world-map-svg" class="world-map" aria-label="World map"></div>
+        </section>
+        <main id="content-panel">
+            <div class="content-card">
+                <h1>Trips</h1>
+                <p class="intro">Under Construction</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/travel.js"></script>
+</body>
+</html>
