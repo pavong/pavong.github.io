@@ -75,7 +75,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 const code = getCountryCode(el);
                 const country = code ? countries[code] : null;
                 if (country && country.visited) {
-                    el.addEventListener('click', () => renderCountryDetails(country));
+                    renderCountryDetails(country);
+                } else {
+                    showNotVisitedState();
                 }
             });
         });
